@@ -1,3 +1,5 @@
+* upstream: https://github.com/anthropics/rattle
+
 # Rattle
 
 Research preview. Not maintained and not accepting contributions.
